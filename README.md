@@ -1,0 +1,2 @@
+# Smartphone-Based-Location-Tracking-Systems-Balancing-Public-Safety-Privacy-and-Cultural-Acceptance
+This project analyzes smartphone location tracking, balancing its public safety benefits (like contact tracing) against major privacy risks. It proposes a secure, "Privacy by Design" system with encryption, anonymization, and strict access controls to build trust and ensure ethical, legal compliance.
